@@ -1,0 +1,29 @@
+{
+  "name": "Room Booking System",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "pnpm --filter web lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.30.1",
+  "type": "module",
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3",
+    "typescript": "~7.0.2"
+  }
+}
