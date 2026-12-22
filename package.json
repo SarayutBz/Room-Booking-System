@@ -7,7 +7,15 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "pnpm --filter web lint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:generate": "pnpm --filter api exec prisma generate",
+    "db:migrate": "pnpm --filter api exec prisma migrate dev",
+    "db:migrate:deploy": "pnpm --filter api exec prisma migrate deploy",
+    "db:studio": "pnpm --filter api exec prisma studio",
+    "db:seed": "pnpm --filter api exec prisma db seed",
+    "db:reset": "pnpm --filter api exec prisma migrate reset"
   },
   "keywords": [],
   "author": "",
